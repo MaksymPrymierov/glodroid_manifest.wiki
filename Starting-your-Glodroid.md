@@ -45,7 +45,7 @@ Put sd-card in respective port, connect Orange Pi to power, connect your working
 #### Additional options for building Android
 You could also build an alternative version of Android, at the moment you can only build Android TV. Android TV is a version of the Android operation system for television and multimedia systems. Android TV includes some applications that are only for Android TV.
 
-To build Android TV, you need to set the `DEVICE_TYPE` variable to` tv` before invoking the `make` command.
+To build Android TV, you need to set the `DEVICE_TYPE` variable to `tv` before invoking the `make` command.
 ```
 ...
 export DEVICE_TYPE=tv
