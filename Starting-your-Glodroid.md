@@ -43,7 +43,7 @@ sync
 Put sd-card in respective port, connect Orange Pi to power, connect your working machine and Orange via usb to work via adb later. Execute `minicom -D /dev/ttyUSB0` to see bootloader logs from board. Turn your board on. Enjoy launch of Android (or failure to do so).
 
 #### Additional options for building Android
-You could also build an alternative version of Android, at the moment you can only build Android TV. Android TV is a version of the Android operation system for television and multimedia systems. Android TV includes some applications that are only for Android TV.
+You could also build an alternative version of Android, at the moment you can only build Android TV. Android TV is a version of the Android operation system for television and multimedia systems. Android TV includes some applications that are only required for Android TV.
 
 To build Android TV, you need to set the `DEVICE_TYPE` variable to `tv` before invoking the `make` command.
 ```
